@@ -5,7 +5,7 @@ import { defineConfig, globalIgnores } from 'eslint/config';
 
 export default defineConfig([
   // 1. Ne jamais analyser le code compilé
-  globalIgnores(['dist']),
+  globalIgnores(['dist', 'src/generated']),
 
   // 2. Règles de base JavaScript + environnement Node
   {
