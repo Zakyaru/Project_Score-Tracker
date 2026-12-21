@@ -31,4 +31,10 @@ export default defineConfig([
     files: ['**/*.js'],
     extends: [tseslint.configs.disableTypeChecked],
   },
+
+  {
+    rules: {
+      '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_' }],
+    },
+  },
 ]);
