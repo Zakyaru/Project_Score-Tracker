@@ -25,8 +25,9 @@ As a visitor, I want to create an account, so that I can be added to groups and 
 
 - I provide a username and a password; my account is created.
 - The username is 3 to 20 characters long (letters, digits, `_`), otherwise it is refused.
+- The username is case-insensitive: it is stored in lowercase, so "Paul" and "paul" are the same account.
 - The username is unique: if it is already taken, it is refused.
-- The password is at least 8 characters long, otherwise it is refused.
+- The password is 8 to 128 characters long, otherwise it is refused.
 - The password is never returned in any response.
 
 ### 2. Log in
